@@ -268,6 +268,7 @@ document.getElementById("checkoutForm").addEventListener("submit", (event) => {
     const formData = new FormData(event.currentTarget);
     const name = String(formData.get("name")).trim();
     const city = String(formData.get("city")).trim();
+    const paymentMethod = String(formData.get("paymentMethod"));
     const reference = `BM-${new Date().toISOString().slice(2, 10).replace(/-/g, "")}-${Math.floor(1000 + Math.random() * 9000)}`;
     const summary = cart.map((item) => {
         const product = products.find((entry) => entry.id === item.id);
@@ -277,7 +278,7 @@ document.getElementById("checkoutForm").addEventListener("submit", (event) => {
     document.getElementById("customerFirstName").textContent = name.split(/\s+/)[0];
     document.getElementById("orderReference").textContent = reference;
     document.getElementById("confirmationSummary").innerHTML =
-        `${summary.map((line) => `<div>${escapeHtml(line)}</div>`).join("")}<strong>Total produits : ${formatPrice(cartTotal())}</strong><br>Livraison : ${escapeHtml(city)} (à confirmer)`;
+        `${summary.map((line) => `<div>${escapeHtml(line)}</div>`).join("")}<strong>Total produits : ${formatPrice(cartTotal())}</strong><br>Livraison : ${escapeHtml(city)} (à confirmer)<br>Mode de paiement souhaité : ${escapeHtml(paymentMethod)}`;
 
     const orders = JSON.parse(localStorage.getItem("batimaison-orders") || "[]");
     orders.push({
@@ -287,6 +288,7 @@ document.getElementById("checkoutForm").addEventListener("submit", (event) => {
             phone: String(formData.get("phone")).trim(),
             city,
             address: String(formData.get("address")).trim(),
+            paymentMethod,
             note: String(formData.get("note")).trim(),
         },
         items: cart.map((item) => ({ ...item })),
