@@ -220,6 +220,13 @@
                     <label>Ville / commune<input name="city" autocomplete="address-level2" required placeholder="Ex. Cotonou"></label>
                 </div>
                 <label>Adresse de livraison<input name="address" autocomplete="street-address" required placeholder="Quartier, rue, repère..."></label>
+                <label>Mode de paiement souhaité
+                    <select name="paymentMethod" required>
+                        <option value="" selected disabled>Choisir un mode de paiement</option>
+                        <option value="Mobile Money">Mobile Money (MTN MoMo / Moov Money)</option>
+                        <option value="Virement bancaire">Virement bancaire</option>
+                    </select>
+                </label>
                 <label>Note pour la livraison <span class="optional">(facultatif)</span><textarea name="note" rows="3" placeholder="Précisions utiles pour trouver votre chantier"></textarea></label>
                 <div class="checkout-total"><span>Total produits</span><strong id="checkoutTotal">0 FCFA</strong></div>
                 <button class="button button-orange checkout-submit" type="submit">Confirmer ma demande <span>→</span></button>
