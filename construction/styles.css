@@ -1105,7 +1105,7 @@ button {
     font-size: 9px; 
     font-weight: 700; 
 }
-.checkout-card input, .checkout-card textarea { 
+.checkout-card input, .checkout-card textarea, .checkout-card select { 
     width: 100%;
     border: 1px solid #ddded7; 
     border-radius: 5px; 
@@ -1119,7 +1119,7 @@ button {
 .checkout-card textarea { 
     resize: vertical; 
 }
-.checkout-card input:focus, .checkout-card textarea:focus { 
+.checkout-card input:focus, .checkout-card textarea:focus, .checkout-card select:focus { 
     border-color: #93a394; 
     box-shadow: 0 0 0 3px rgba(47,77,64,.08); 
 }
