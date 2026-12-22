@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f4f0">
+    <meta name="description" content="Trouvez vos matériaux et outils de construction, commandez en ligne et faites-vous livrer sur votre chantier.">
+    <title>BatiMaison — Matériaux & outils de construction</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="./Logo.png" type="image/x-icon">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="announcement">
+        <span class="announcement-dot"></span>
+        Livraison sur votre chantier · Commandez sans vous déplacer
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="BatiMaison, accueil">
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 36 36"><path d="M5 16.2 18 5l13 11.2v14H21v-9h-6v9H5z"/><path class="brand-line" d="M2.5 18.5 18 5l15.5 13.5"/></svg>
+            </span>
+            <span class="brand-copy">bati<span>maison</span><small>MATÉRIAUX & OUTILS</small></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+            <a href="#catalogue">Boutique</a>
+            <a href="#categories">Catégories</a>
+            <a href="#services">Nos services</a>
+        </nav>
+
+        <div class="header-actions">
+            <label class="search-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+                <input id="searchInput" type="search" placeholder="Rechercher un produit..." aria-label="Rechercher un produit">
+                <kbd>/</kbd>
+            </label>
+            <button class="cart-button" id="openCart" aria-label="Ouvrir le panier">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+                <span>Panier</span><b id="cartCount">0</b>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <span class="hero-kicker"><span></span> TOUT POUR BÂTIR, AU MÊME ENDROIT</span>
+                <h1>Votre chantier.<br>Bien <em>équipé.</em></h1>
+                <p>Matériaux, outils et équipements de qualité, livrés directement chez vous ou sur votre chantier.</p>
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#catalogue">Découvrir la boutique <span aria-hidden="true">→</span></a>
+                    <span class="hero-note"><strong>Simple & rapide</strong><br>Votre commande en quelques clics</span>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-avatars" aria-hidden="true"><i>JM</i><i>AK</i><i>F</i></div>
+                    <span><strong>+ de 1 200</strong> clients équipés</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=85" alt="Ouvrier travaillant sur un chantier de construction">
+                <div class="hero-image-shade"></div>
+                <div class="hero-float-card">
+                    <span class="float-icon">✓</span>
+                    <span><strong>Livraison chantier</strong><small>On s’occupe de tout</small></span>
+                </div>
+                <div class="hero-photo-caption">CONSTRUIRE EN TOUTE SÉRÉNITÉ</div>
+            </div>
+            <div class="hero-index"><span>01</span> / 03</div>
+        </section>
+
+        <section class="benefits" aria-label="Avantages">
+            <div class="benefit">
+                <span class="benefit-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v11H3zM14 11h4l3 3v4h-7z"/><circle cx="7.5" cy="19" r="2"/><circle cx="17.5" cy="19" r="2"/></svg>
+                </span>
+                <span><strong>Livraison chantier</strong><small>À l’adresse de votre choix</small></span>
+            </div>
+            <div class="benefit">
+                <span class="benefit-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.2 3.2 7.6 7.5 9.5 4.3-1.9 7.5-5.3 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <span><strong>Produits sélectionnés</strong><small>Qualité et fiabilité au rendez-vous</small></span>
+            </div>
+            <div class="benefit">
+                <span class="benefit-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M17 7.5c0-1.7-2.2-3-5-3S7 5.8 7 7.5 9.2 10.5 12 10.5s5 1.3 5 3-2.2 3-5 3-5-1.3-5-3"/></svg>
+                </span>
+                <span><strong>Prix transparents</strong><small>Aucun frais caché au panier</small></span>
+            </div>
+            <div class="benefit">
+                <span class="benefit-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v5h4v-5H4Zm12 0v5h4v-5h-4Zm0 6a4 4 0 0 1-4 2h-1"/></svg>
+                </span>
+                <span><strong>Besoin d’un conseil ?</strong><small>Notre équipe vous accompagne</small></span>
+            </div>
+        </section>
+
+        <section class="category-section section-wrap" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">TROUVEZ CE QU’IL VOUS FAUT</span>
+                    <h2>Explorez nos catégories</h2>
+                </div>
+                <a class="text-link" href="#catalogue">Voir tous les produits <span>→</span></a>
+            </div>
+            <div class="category-grid">
+                <button class="category-card category-tools" data-category="Outils">
+                    <span class="category-photo"></span>
+                    <span class="category-overlay"></span>
+                    <span class="category-label"><small>01 / ESSENTIELS</small><strong>Outils</strong><i>→</i></span>
+                </button>
+                <button class="category-card category-materials" data-category="Matériaux">
+                    <span class="category-photo"></span>
+                    <span class="category-overlay"></span>
+                    <span class="category-label"><small>02 / GROS ŒUVRE</small><strong>Matériaux</strong><i>→</i></span>
+                </button>
+                <button class="category-card category-electric" data-category="Électricité">
+                    <span class="category-photo"></span>
+                    <span class="category-overlay"></span>
+                    <span class="category-label"><small>03 / INSTALLATION</small><strong>Électricité</strong><i>→</i></span>
+                </button>
+                <button class="category-card category-paint" data-category="Peinture">
+                    <span class="category-photo"></span>
+                    <span class="category-overlay"></span>
+                    <span class="category-label"><small>04 / FINITIONS</small><strong>Peinture</strong><i>→</i></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="products-section section-wrap" id="catalogue">
+            <div class="section-heading products-heading">
+                <div>
+                    <span class="section-kicker">SÉLECTION BÂTIMAISON</span>
+                    <h2>Les indispensables du chantier</h2>
+                </div>
+                <div class="product-filters" id="productFilters" aria-label="Filtrer les produits">
+                    <button class="filter-chip active" data-category="Tous">Tout voir</button>
+                    <button class="filter-chip" data-category="Outils">Outils</button>
+                    <button class="filter-chip" data-category="Matériaux">Matériaux</button>
+                    <button class="filter-chip" data-category="Électricité">Électricité</button>
+                    <button class="filter-chip" data-category="Plomberie">Plomberie</button>
+                    <button class="filter-chip" data-category="Peinture">Peinture</button>
+                    <button class="filter-chip" data-category="Carrelage">Carrelage</button>
+                    <button class="filter-chip" data-category="Sécurité">Sécurité</button>
+                    <button class="filter-chip" data-category="Couverture">Couverture</button>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+            <div class="no-results" id="noResults" hidden>
+                <span>⌕</span>
+                <strong>Aucun produit trouvé</strong>
+                <p>Essayez un autre mot-clé ou une autre catégorie.</p>
+            </div>
+        </section>
+
+        <section class="delivery-banner" id="services">
+            <div class="delivery-image">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80" alt="Préparation de matériaux pour un chantier">
+            </div>
+            <div class="delivery-copy">
+                <span class="section-kicker">ON VOUS FACILITE LE CHANTIER</span>
+                <h2>Vous commandez.<br><em>On livre.</em></h2>
+                <p>Plus besoin de transporter vos sacs de ciment ou vos équipements. Indiquez votre adresse au moment de la commande, nous préparons votre livraison.</p>
+                <div>
+                <a href="#catalogue" class="button button-dark">Faire mes achats <span aria-hidden="true">→</span></a>
+                <a href="https://whatsapp.com/dl/" class="button button-dark" target="_blank">Discutez sur whatsApp</a>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#" aria-label="BatiMaison, accueil">
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 36 36"><path d="M5 16.2 18 5l13 11.2v14H21v-9h-6v9H5z"/><path class="brand-line" d="M2.5 18.5 18 5l15.5 13.5"/></svg>
+            </span>
+            <span class="brand-copy">bati<span>maison</span><small>MATÉRIAUX & OUTILS</small></span>
+        </a>
+        <p>Les bons matériaux, au bon endroit.</p>
+        <span class="footer-copy">© 2026 BatiMaison. Tous droits réservés.</span>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+        <div class="drawer-header">
+            <div><span class="section-kicker">VOTRE SÉLECTION</span><h2 id="cartTitle">Mon panier <span id="drawerCount">(0)</span></h2></div>
+            <button class="close-button" id="closeCart" aria-label="Fermer le panier">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-empty" id="cartEmpty">
+            <span class="empty-cart-icon">⌑</span>
+            <strong>Votre panier est vide</strong>
+            <p>Ajoutez des produits et ils apparaîtront ici.</p>
+            <button class="button button-dark" id="continueShopping">Découvrir la boutique</button>
+        </div>
+        <div class="cart-summary" id="cartSummary" hidden>
+            <div class="summary-line"><span>Sous-total</span><strong id="cartSubtotal">0 FCFA</strong></div>
+            <div class="summary-line delivery-line"><span>Livraison</span><span>Calculée après confirmation</span></div>
+            <div class="summary-total"><span>Total produits</span><strong id="cartTotal">0 FCFA</strong></div>
+            <button class="button button-orange checkout-button" id="checkoutButton">Continuer ma commande <span>→</span></button>
+            <p class="secure-note">Votre demande de commande sera préparée avec vos coordonnées et votre adresse de livraison.</p>
+        </div>
+    </aside>
+
+    <div class="checkout-modal" id="checkoutModal" aria-hidden="true">
+        <div class="checkout-card" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+            <div class="drawer-header">
+                <div><span class="section-kicker">DERNIÈRE ÉTAPE</span><h2 id="checkoutTitle">Infos de livraison</h2></div>
+                <button class="close-button" id="closeCheckout" aria-label="Fermer">×</button>
+            </div>
+            <form id="checkoutForm">
+                <label>Nom complet<input name="name" autocomplete="name" required placeholder="Ex. Jean Koffi"></label>
+                <div class="form-row">
+                    <label>Téléphone<input name="phone" type="tel" autocomplete="tel" required placeholder="+229 00 00 00 00"></label>
+                    <label>Ville / commune<input name="city" autocomplete="address-level2" required placeholder="Ex. Cotonou"></label>
+                </div>
+                <label>Adresse de livraison<input name="address" autocomplete="street-address" required placeholder="Quartier, rue, repère..."></label>
+                <label>Note pour la livraison <span class="optional">(facultatif)</span><textarea name="note" rows="3" placeholder="Précisions utiles pour trouver votre chantier"></textarea></label>
+                <div class="checkout-total"><span>Total produits</span><strong id="checkoutTotal">0 FCFA</strong></div>
+                <button class="button button-orange checkout-submit" type="submit">Confirmer ma demande <span>→</span></button>
+                <p class="form-disclaimer">Démo : cette demande reste enregistrée dans ce navigateur et n’est pas encore envoyée à un vendeur.</p>
+            </form>
+        </div>
+    </div>
+
+    <div class="confirmation-modal" id="confirmationModal" aria-hidden="true">
+        <div class="confirmation-card" role="dialog" aria-modal="true" aria-labelledby="confirmationTitle">
+            <span class="confirmation-check">✓</span>
+            <span class="section-kicker">DEMANDE PRÉPARÉE</span>
+            <h2 id="confirmationTitle">Merci <span id="customerFirstName"></span> !</h2>
+            <p>La demande <strong id="orderReference"></strong> est enregistrée dans ce navigateur. Elle n’est pas encore transmise à un vendeur ; la boutique devra être connectée à un service de commande pour recevoir les demandes.</p>
+            <div class="confirmation-summary" id="confirmationSummary"></div>
+            <button class="button button-dark" id="finishOrder">Retour à la boutique</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
