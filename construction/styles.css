@@ -7,8 +7,8 @@
     --green: #142d4e;
     --orange: #f59e0b;
     --pale-green: #fff3db;
-    --font-display: "Manrope", sans-serif;
-    --font-body: "DM Sans", sans-serif;
+    --font-display: "Montserrat", sans-serif;
+    --font-body: "Inter", sans-serif;
 }
 
 * { 
@@ -67,7 +67,7 @@ button {
     text-align: center;
     font-size: 10px;
     letter-spacing: .045em;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--font-body);
 }
 .announcement-dot {
     display: inline-block; 
@@ -295,7 +295,7 @@ button {
 }
 .delivery-copy h2{
     font-weight: 700;
-    font-family: "Montserrat", sans-serif;
+    font-family: var(--font-display);
 }
 .hero-copy > p { 
     max-width: 390px; 
@@ -1343,7 +1343,7 @@ button {
         margin-top: 15px; 
         font-size: 49px;
         font-weight: 700;
-        font-family: "Montserrat", sans-serif; 
+        font-family: var(--font-display); 
     }
     .hero-copy > p { 
         max-width: 345px; 
@@ -1439,7 +1439,7 @@ button {
     }
     .category-label strong { 
         font-size: 14px;
-        font-family: "Montserrat", sans-serif;
+        font-family: var(--font-display);
         font-weight: 700; 
     }
     .category-label small { 
