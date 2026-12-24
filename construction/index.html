@@ -8,10 +8,7 @@
     <title>BatiMaison — Matériaux & outils de construction</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="shortcut icon" href="./Logo.png" type="image/x-icon">
     <script src="app.js" defer></script>
@@ -115,23 +112,60 @@
             </div>
             <div class="category-grid">
                 <button class="category-card category-tools" data-category="Outils">
-                    <span class="category-photo"></span>
-                    <span class="category-overlay"></span>
+                    <span class="category-art" aria-hidden="true">
+                        <svg viewBox="0 0 200 150" fill="none">
+                            <path d="m63 99 53-53 15 15-53 53z" fill="#d78a3b"/>
+                            <path d="m112 39 13-13 30 30-13 13z" fill="#183653"/>
+                            <path d="m108 41 13-13 9 9-13 13z" fill="#f3bd65"/>
+                            <path d="m58 104 9-9 20 20-9 9z" fill="#183653"/>
+                            <path d="m72 44 14 14-8 8-14-14c-7-7-7-18 0-25l17 17-8 8-8-8c-2 2-1 6 1 8Z" fill="#183653"/>
+                            <path d="m70 57 13 13" stroke="#f3bd65" stroke-width="4" stroke-linecap="round"/>
+                            <circle cx="139" cy="104" r="20" fill="#fff" fill-opacity=".72"/>
+                            <path d="M130 104h18m-9-9v18" stroke="#d78a3b" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </span>
                     <span class="category-label"><small>01 / ESSENTIELS</small><strong>Outils</strong><i>→</i></span>
                 </button>
                 <button class="category-card category-materials" data-category="Matériaux">
-                    <span class="category-photo"></span>
-                    <span class="category-overlay"></span>
+                    <span class="category-art" aria-hidden="true">
+                        <svg viewBox="0 0 200 150" fill="none">
+                            <path d="M37 68 100 35l63 33v10H37z" fill="#e1a15e"/>
+                            <path d="M37 78h126v27H37z" fill="#c77d45"/>
+                            <path d="M37 105h126v27H37z" fill="#b96b3d"/>
+                            <path d="M49 78v27m40-27v27m40-27v27m-60 0v27m42-27v27" stroke="#f6d5aa" stroke-width="5"/>
+                            <path d="M47 86h34m42 0h31M48 113h38m42 0h23" stroke="#e9b880" stroke-width="2" opacity=".8"/>
+                            <path d="M93 40h14v21H93z" fill="#f6d5aa"/>
+                            <path d="M88 61h24v7H88z" fill="#183653"/>
+                        </svg>
+                    </span>
                     <span class="category-label"><small>02 / GROS ŒUVRE</small><strong>Matériaux</strong><i>→</i></span>
                 </button>
                 <button class="category-card category-electric" data-category="Électricité">
-                    <span class="category-photo"></span>
-                    <span class="category-overlay"></span>
+                    <span class="category-art" aria-hidden="true">
+                        <svg viewBox="0 0 200 150" fill="none">
+                            <circle cx="99" cy="73" r="46" fill="#fff" fill-opacity=".66"/>
+                            <path d="M69 68a30 30 0 1 1 60 0c0 12-7 19-14 27-4 4-5 9-5 14H88c0-5-1-10-5-14-7-8-14-15-14-27Z" fill="#f4be55"/>
+                            <path d="M88 108h22m-20 8h18m-14 8h10" stroke="#183653" stroke-width="5" stroke-linecap="round"/>
+                            <path d="m105 46-17 29h14l-7 19 24-34h-15l8-14Z" fill="#fff" stroke="#183653" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M99 19v-8m40 25 6-6m-91 6-6-6" stroke="#d78a3b" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                    </span>
                     <span class="category-label"><small>03 / INSTALLATION</small><strong>Électricité</strong><i>→</i></span>
                 </button>
                 <button class="category-card category-paint" data-category="Peinture">
-                    <span class="category-photo"></span>
-                    <span class="category-overlay"></span>
+                    <span class="category-art" aria-hidden="true">
+                        <svg viewBox="0 0 200 150" fill="none">
+                            <path d="M57 47h58v28H57z" fill="#183653"/>
+                            <path d="M63 53h46v16H63z" fill="#f4be55"/>
+                            <path d="M77 75h18v38H77z" fill="#d78a3b"/>
+                            <path d="M70 111h32v9H70z" fill="#183653"/>
+                            <path d="M112 51h24v14h-24" stroke="#183653" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M136 65v17h-19" stroke="#183653" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M104 84h27v16h-27z" fill="#e6a16c"/>
+                            <path d="M104 84h27v5h-27z" fill="#bf7345"/>
+                            <path d="M132 91h9m-6 7 6 3m-8-16 7-4" stroke="#d78a3b" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </span>
                     <span class="category-label"><small>04 / FINITIONS</small><strong>Peinture</strong><i>→</i></span>
                 </button>
             </div>
