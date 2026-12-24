@@ -1,12 +1,12 @@
 :root {
-    --ink: #1d2925;
-    --muted: #737c77;
-    --paper: #ddd2d2;
-    --white: #fff;
-    --line: #e7e5df;
-    --green: #2f4d40;
-    --orange: #e97947;
-    --pale-green: #e7eee8;
+    --ink: #1f2937;
+    --muted: #64748b;
+    --paper: #f4f6f8;
+    --white: #ffffff;
+    --line: #dde2e7;
+    --green: #142d4e;
+    --orange: #f59e0b;
+    --pale-green: #fff3db;
     --font-display: "Manrope", sans-serif;
     --font-body: "DM Sans", sans-serif;
 }
@@ -37,6 +37,28 @@ button {
     color: inherit; 
 }
 
+.announcement{
+    overflow: hidden;
+    display: block;
+    text-align: left;
+}
+.announcement-text{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    padding-left: 100%;
+    animation: defilement 15s linear infinite
+}
+@keyframes defilement {
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+
 .announcement {
     min-height: 32px;
     padding: 7px 18px;
@@ -45,8 +67,9 @@ button {
     text-align: center;
     font-size: 10px;
     letter-spacing: .045em;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-.announcement-dot { 
+.announcement-dot {
     display: inline-block; 
     width: 6px; height: 6px; 
     margin: 0 7px 1px 0; 
@@ -235,12 +258,17 @@ button {
     justify-content: center; 
     align-items: flex-start; 
     padding: 66px 45px 68px 0; 
+    box-shadow: 90px 0px 90px rgb(218, 218, 218);
 }
 .hero-kicker, .section-kicker { 
     color: #7c6a51; 
     font-size: 9px; 
-    font-weight: 700; 
+    font-weight:900; 
     letter-spacing: .15em; 
+}
+.section-heading h2{
+    font-size: 80px;
+    font-weight:900;
 }
 .hero-kicker { 
     display: flex; 
@@ -256,7 +284,7 @@ button {
 .hero h1 { 
     margin: 19px 0 13px; 
     font-family: var(--font-display); 
-    font-size: clamp(42px, 5.2vw, 69px); 
+    font-size: 50px; 
     line-height: .99; 
     letter-spacing: -.075em; 
     font-weight: 700; 
@@ -264,6 +292,10 @@ button {
 .hero h1 em, .delivery-copy h2 em { 
     color: var(--orange); 
     font-style: normal; 
+}
+.delivery-copy h2{
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
 }
 .hero-copy > p { 
     max-width: 390px; 
@@ -302,7 +334,7 @@ button {
     color: white; 
     margin-top: 10px;
     &:hover{
-        background-color: #fc8e5a;
+        background-color: var(--orange);
     }
 }
 .button-dark span, .button-orange span { 
@@ -378,7 +410,7 @@ button {
 }
 .hero-float-card { 
     position: absolute; 
-    left: 26px; 
+    left: 27px; 
     bottom: 30px; 
     display: flex; 
     align-items: center; 
@@ -418,7 +450,7 @@ button {
     font-size: 8px; 
     letter-spacing: .18em; 
 }
-.hero-index { 
+/* .hero-index { 
     position: absolute; 
     right: max(calc((100vw - 1200px) / 2), 5.5vw); 
     top: 29px; 
@@ -429,7 +461,7 @@ button {
 .hero-index span { 
     color: white; 
     font-size: 13px; 
-}
+} */
 
 .benefits { 
     display: grid; 
@@ -453,7 +485,7 @@ button {
     flex: 0 0 auto; 
     place-items: center; 
     border-radius: 50%; 
-    background: var(--pale-green); 
+    background: #ffaf0f; 
     color: var(--green); 
 }
 .benefit-icon svg { 
@@ -482,7 +514,7 @@ button {
     margin: 0 auto; 
 }
 .category-section { 
-    padding-top: 70px; 
+    padding-top: 40px; 
 }
 .section-heading { 
     display: flex; 
@@ -594,11 +626,6 @@ button {
     border-color: var(--orange); 
 }
 
-.product-info:hover{
-    background-color: #d77f54;
-    color: white;
-}
-
 .products-section { 
     padding-top: 82px; 
     padding-bottom: 82px; 
@@ -618,19 +645,25 @@ button {
     border: 1px solid transparent; 
     border-radius: 18px; 
     background: transparent; 
-    color: #737c77; 
+    color: #070707; 
     cursor: pointer; 
-    font-size: 9px; 
-    transition: .18s; 
+    font-size: 10px; 
+    transition: .18s;
+    background: rgb(208, 206, 206); 
+    border-color: rgb(208, 206, 206);
+    font-weight: 900;
 }
 .filter-chip:hover { 
-    color: var(--ink); 
+    border-color: none;
+    color: var(--ink);
+    background: #fda203;
+    transform: translateY(-3px);
 }
-.filter-chip.active { 
-    border-color: #dfe4dd; 
-    background: #e9eee8; 
-    color: var(--green); 
-    font-weight: 700; 
+.filter-chip.active :hover { 
+    border-color: rgb(29, 29, 29); 
+    background: #fda203; 
+    color: #070707; 
+    font-weight: 800; 
 }
 .products-grid { 
     display: grid; 
@@ -648,6 +681,8 @@ button {
 .product-card:hover { 
     transform: translateY(-3px); 
     box-shadow: 0 12px 30px rgba(32,44,37,.08); 
+    background-color: rgb(248, 162, 3);
+    color: black;
 }
 .product-image { 
     position: relative; 
@@ -691,7 +726,7 @@ button {
     border-radius: 50%; 
     background: rgba(255,255,255,.92); 
     cursor: pointer; 
-    color: #66716b; 
+    color: #1b1d1b; 
 }
 .favorite-button svg { 
     width: 15px; 
@@ -700,16 +735,16 @@ button {
     stroke-width: 1.7; 
 }
 .favorite-button.active { 
-    color: #e97867; 
+    color: rgb(239, 156, 2); 
 }
 .favorite-button.active svg { 
-    fill: #e97867; 
+    fill: rgb(239, 156, 2); 
 }
 .product-info { 
     padding: 13px 13px 12px; 
 }
 .product-category { 
-    color: #f0aa60; 
+    color: rgb(47, 43, 43); 
     font-size: 8px; 
     font-weight: 700; 
     letter-spacing: .12em; 
@@ -732,8 +767,9 @@ button {
     letter-spacing: .03em; 
 }
 .product-rating small { 
-    color: #f0aa60; 
-    font-size: 8px; 
+    color: rgb(47, 43, 43);
+    font-size: 9px;
+    font-weight: 600; 
 }
 .product-bottom { 
     display: flex; 
@@ -860,11 +896,11 @@ button {
 }
 .site-footer > p { 
     margin: 0 auto 0 0; 
-    color: #929993; 
+    color: #8a978a; 
     font-size: 9px; 
 }
 .footer-copy { 
-    color: #929993; 
+    color: #8a978a; 
     font-size: 8px; 
 }
 
@@ -1303,9 +1339,11 @@ button {
     .hero-copy { 
         padding: 42px 23px 28px; 
     }
-    .hero h1 { 
+    .hero-copy h1 { 
         margin-top: 15px; 
-        font-size: 49px; 
+        font-size: 49px;
+        font-weight: 700;
+        font-family: "Montserrat", sans-serif; 
     }
     .hero-copy > p { 
         max-width: 345px; 
@@ -1400,7 +1438,9 @@ button {
         bottom: 11px; 
     }
     .category-label strong { 
-        font-size: 14px; 
+        font-size: 14px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700; 
     }
     .category-label small { 
         font-size: 6px; 
